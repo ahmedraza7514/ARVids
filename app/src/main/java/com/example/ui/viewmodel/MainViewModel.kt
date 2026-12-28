@@ -145,7 +145,9 @@ class MainViewModel(application: Application) : AndroidViewModel(application) {
     private fun isValidSocialUrl(url: String): Boolean {
         val lower = url.lowercase().trim()
         return (lower.startsWith("http://") || lower.startsWith("https://")) &&
-                (lower.contains("instagram.com") ||
+                (lower.contains("youtube.com") ||
+                        lower.contains("youtu.be") ||
+                        lower.contains("instagram.com") ||
                         lower.contains("tiktok.com") ||
                         lower.contains("facebook.com") ||
                         lower.contains("fb.watch") ||
