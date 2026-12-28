@@ -626,6 +626,8 @@ fun FloatingDownloadOverlay(
                     }
 
                     CookieManager.getInstance().setAcceptCookie(true)
+                    CookieManager.getInstance().setAcceptThirdPartyCookies(this, true)
+                    CookieManager.getInstance().flush()
 
                     addJavascriptInterface(
                         WebAppInterface(
